@@ -12,8 +12,25 @@ public class Subject2 {
         /*
         结果
         false
-true
-true */
+        true
+        true */
+
+        System.err.println("Int 测试");
+        Integer intA = 100;
+        Integer intB = 100;
+        Integer intC = 200;
+        Integer intD = 200;
+        System.err.println(intA == intB);
+        System.err.println(intC == intD); //用不到常量池,所以是false,常量池只到-128到127
+
+        System.err.println(intA.equals(intB));
+        System.err.println(intC.equals(intD));
+        /*
+        true
+        false
+        true
+        true
+         */
 
 
     }
