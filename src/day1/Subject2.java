@@ -1,3 +1,5 @@
+package day1;
+
 public class Subject2 {
     public static void main(String[] args) {
         System.out.println("题目 2：== 与 equals 验证题");
